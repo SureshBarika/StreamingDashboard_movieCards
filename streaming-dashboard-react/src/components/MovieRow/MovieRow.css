@@ -1,0 +1,5 @@
+.row{ margin-top:28px; }
+.row-header{ display:flex; align-items:center; justify-content:space-between; }
+.row-title{ font-weight:700; font-size:18px; }
+.row-cards{ display:flex; gap:12px; overflow-x:auto; padding:16px 6px; scroll-behavior:smooth; }
+.row-cards > *{ flex: 0 0 auto; }

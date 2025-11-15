@@ -1,0 +1,15 @@
+.header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  padding:12px 0;
+}
+.brand{ display:flex; gap:12px; align-items:center; }
+.logo{
+  width:46px; height:46px; border-radius:10px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  display:inline-flex; align-items:center; justify-content:center; font-weight:900; color:var(--accent);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+}
+nav a{ color:var(--muted); font-weight:600; }
